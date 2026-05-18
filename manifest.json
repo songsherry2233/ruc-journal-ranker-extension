@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "RUC PAM Journal Ranker",
+  "version": "0.4.2",
+  "description": "v4.2：按真实超星/中文发现 zyList HTML 结构识别“出处”行，避免作者/关键词/摘要误扫。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.zhizhen.com/*",
+    "*://ss.zhizhen.com/*",
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "RUC PAM Journal Ranker"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "contentScript.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "data/*.json"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

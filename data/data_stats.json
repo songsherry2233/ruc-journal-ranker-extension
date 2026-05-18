@@ -1,0 +1,13 @@
+{
+  "pam_original_count": 167,
+  "school_2022_extracted_count": 1524,
+  "school_2017_extracted_count": 757,
+  "unified_count": 1539,
+  "pam_levels": {
+    "A+": 38,
+    "A": 808,
+    "B": 633,
+    "C": 57,
+    "无": 3
+  }
+}

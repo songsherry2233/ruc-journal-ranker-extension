@@ -1,0 +1,25 @@
+{
+  "version": "0.3.8",
+  "cssci_source": {
+    "name": "CSSCI来源期刊目录（2023-2024）",
+    "note": "已补入可从表格版网页稳定解析并经人工归并的CSSCI来源期刊；后续可继续导入官方/学校XLSX覆盖。",
+    "count_added_or_marked": 269
+  },
+  "cscd_source": {
+    "name": "CSCD来源期刊目录（2025-2026）",
+    "note": "已补入可从公开页面稳定解析的CSCD来源期刊子集和高频中文科技核心项；后续可导入官方title list完成全量覆盖。",
+    "count_added_or_marked": 103
+  },
+  "sci_ssci_ahci": {
+    "status": "预留导入接口",
+    "recommended_input": "Clarivate Master Journal List 导出的CSV/XLSX title list",
+    "fields_supported": [
+      "name",
+      "issn",
+      "eissn",
+      "index",
+      "database",
+      "source"
+    ]
+  }
+}

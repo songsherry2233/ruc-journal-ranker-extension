@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>RUC PAM Journal Ranker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h1>期刊等级查询</h1>
+
+  <input id="search" placeholder="输入期刊名，如 中国行政管理" />
+  <div id="result" class="result"></div>
+
+  <div class="switches">
+    <label><input type="checkbox" id="enableRuc" checked /> 显示人大公管等级</label>
+    <label><input type="checkbox" id="enableSchool" checked /> 显示人大校级目录</label>
+    <label><input type="checkbox" id="enableMeta" checked /> 显示中科院 / IF / CSSCI</label>
+    <label><input type="checkbox" id="showMultipleHits" /> 调试：同一位置显示多个候选命中</label>
+  </div>
+
+  <div id="statBox" class="muted stat"></div>
+  <a href="options.html" target="_blank">导入或编辑自定义期刊数据</a>
+
+  <script src="popup.js"></script>
+</body>
+</html>

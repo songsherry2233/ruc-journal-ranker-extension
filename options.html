@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>RUC PAM Journal Ranker 设置</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main>
+    <h1>自定义补充期刊数据</h1>
+    <p>
+      PDF 目录已经被整理进 <code>data/unified_journals.json</code>。这里主要用于补充中科院分区、影响因子、CSSCI、别名，或手动修正某个期刊等级。
+    </p>
+
+    <pre>[
+  {
+    "name": "Journal of Public Administration Research and Theory",
+    "aliases": ["JPART"],
+    "pamLevel": "A+",
+    "school2022Level": "学校国际A+",
+    "cas": "1区",
+    "impactFactor": "请填年份IF",
+    "cssci": ""
+  },
+  {
+    "name": "中国行政管理",
+    "aliases": ["中国行政管理杂志"],
+    "cssci": "CSSCI",
+    "impactFactor": ""
+  }
+]</pre>
+
+    <textarea id="jsonInput" spellcheck="false"></textarea>
+
+    <div class="buttons">
+      <button id="save">保存到插件本地</button>
+      <button id="clear">清空自定义数据</button>
+      <button id="loadCurrent">读取当前已保存数据</button>
+    </div>
+
+    <div id="msg"></div>
+  
+    <h2>SCI / SSCI / A&amp;HCI 导入说明</h2>
+    <p>后续可将 Clarivate Master Journal List 导出的 title list 转为 JSON 后粘贴到这里。字段建议：</p>
+    <pre>[
+  {
+    "name": "Journal Name",
+    "issn": "1234-5678",
+    "indexedBy": "SSCI",
+    "coreCSource": "Clarivate Master Journal List",
+    "pamLevel": "C"
+  }
+]</pre>
+    <p>导入规则：若不是学院 A+/A/B，则按核心来源兜底为人大公管 C。</p>
+  
+<section class="wos-import-section">
+  <h2>SCI / SSCI / A&amp;HCI 官方 Title List 导入</h2>
+  <p>
+    建议从 Web of Science / Master Journal List 下载 SCIE、SSCI、A&amp;HCI 的 CSV title list，
+    然后粘贴到下面。插件会把这些来源标为核心 C 类来源；若期刊已经是学院 A+/A/B，则保留高等级。
+  </p>
+  <textarea id="wosCsvInput" spellcheck="false" placeholder="粘贴 Clarivate Master Journal List 导出的 CSV 内容。需要至少包含期刊名列，例如 Journal title / Full Journal Title / Title / Source Title。"></textarea>
+  <div class="buttons">
+    <button id="importWosCsv">导入 WoS CSV 为 C 类兜底库</button>
+    <button id="previewWosCsv" type="button">预览解析数量</button>
+  </div>
+  <div id="wosImportMsg"></div>
+</section>
+
+</main>
+
+  <script src="options.js"></script>
+</body>
+</html>

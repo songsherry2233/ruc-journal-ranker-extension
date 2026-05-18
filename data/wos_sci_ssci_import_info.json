@@ -1,0 +1,37 @@
+{
+  "version": "0.3.9",
+  "name": "SCI/SSCI/A&HCI 官方来源与导入说明",
+  "official_sources": [
+    {
+      "source": "Web of Science Help Center - Collection Development Tools",
+      "statement": "SCI-Expanded、SSCI、A&HCI、ESCI 的可下载期刊清单含 categories 和 ISSN/eISSN，入口在 Web of Science / Master Journal List，需要访问权限或注册登录。",
+      "url": "https://webofscience.zendesk.com/hc/en-us/articles/44444401541521-Collection-Development-Tools"
+    },
+    {
+      "source": "Clarivate Web of Science Core Collection",
+      "statement": "Web of Science Core Collection 覆盖超过 22,000 种期刊；完整收录期刊应通过 Master Journal List 查询/下载。",
+      "url": "https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/"
+    },
+    {
+      "source": "Csomós 2024, Journal of Data and Information Science",
+      "statement": "作者说明 SCIE 和 SSCI 的 Master Journal List 可在 Clarivate 网站注册后以 CSV 格式下载；研究中合并后得到 12,402 种 SCIE/SSCI 期刊。",
+      "url": "https://www.degruyterbrill.com/document/doi/10.2478/jdis-2024-0002/html"
+    }
+  ],
+  "current_strategy": "本插件不伪造全量 SCI/SSCI/A&HCI 清单。v3.9 提供官方 CSV 一键导入接口；导入后若不是学院 A+/A/B，自动作为 人大公管 C。",
+  "supported_import_columns": [
+    "Journal title",
+    "Full Journal Title",
+    "Title",
+    "Source Title",
+    "Journal Name",
+    "ISSN",
+    "eISSN",
+    "Web of Science Index",
+    "Edition",
+    "Index",
+    "Collection",
+    "Category",
+    "Web of Science Categories"
+  ]
+}

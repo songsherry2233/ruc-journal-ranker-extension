@@ -1,0 +1,141 @@
+.ruc-pam-badge-line {
+  margin: 4px 0 6px 0 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 4px !important;
+  align-items: center !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif !important;
+}
+
+.ruc-pam-journal-badge {
+  display: inline-flex !important;
+  gap: 4px !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+}
+
+.ruc-pam-chip {
+  display: inline-block !important;
+  border-radius: 999px !important;
+  padding: 2px 7px !important;
+  font-size: 12px !important;
+  line-height: 1.45 !important;
+  font-weight: 650 !important;
+  border: 1px solid rgba(0,0,0,.08) !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,.05) !important;
+  color: #1f2937 !important;
+  background: #f3f4f6 !important;
+  vertical-align: middle !important;
+}
+
+.ruc-level-aplus { background: #7f1d1d !important; color: #fff !important; }
+.ruc-level-a { background: #b91c1c !important; color: #fff !important; }
+.ruc-level-a- { background: #dc2626 !important; color: #fff !important; }
+.ruc-level-b { background: #1d4ed8 !important; color: #fff !important; }
+.ruc-level-c { background: #047857 !important; color: #fff !important; }
+.ruc-school { background: #ede9fe !important; color: #5b21b6 !important; }
+.ruc-school-old { background: #fef3c7 !important; color: #92400e !important; }
+.ruc-meta { background: #eef2ff !important; color: #3730a3 !important; }
+
+
+
+/* ===== RUC PAM Journal Ranker v3.4 forced visible styles ===== */
+.ruc-pam-badge-line {
+  display: inline-flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+  align-items: center !important;
+  margin: 4px 0 6px 8px !important;
+  vertical-align: middle !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif !important;
+  position: relative !important;
+  z-index: 2147483000 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.ruc-pam-badge-line.ruc-pam-block {
+  display: flex !important;
+  margin: 6px 0 !important;
+}
+
+.ruc-pam-badge-line.ruc-pam-inline {
+  display: inline-flex !important;
+}
+
+.ruc-pam-chip {
+  display: inline-block !important;
+  border-radius: 999px !important;
+  padding: 3px 9px !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  font-weight: 700 !important;
+  border: 1px solid rgba(0,0,0,.08) !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,.14) !important;
+  white-space: nowrap !important;
+  text-decoration: none !important;
+}
+
+.ruc-level-aplus {
+  background: #7f1d1d !important;
+  color: #fff !important;
+}
+.ruc-level-a {
+  background: #b91c1c !important;
+  color: #fff !important;
+}
+.ruc-level-aminus {
+  background: #ea580c !important;
+  color: #fff !important;
+}
+.ruc-level-b {
+  background: #1d4ed8 !important;
+  color: #fff !important;
+}
+.ruc-level-c {
+  background: #047857 !important;
+  color: #fff !important;
+}
+.ruc-level-unknown {
+  background: #4b5563 !important;
+  color: #fff !important;
+}
+.ruc-school {
+  background: #ede9fe !important;
+  color: #5b21b6 !important;
+}
+.ruc-meta {
+  background: #eef2ff !important;
+  color: #3730a3 !important;
+}
+
+#ruc-pam-floating-detected-badge {
+  position: fixed !important;
+  top: 92px !important;
+  right: 18px !important;
+  z-index: 2147483647 !important;
+  max-width: 360px !important;
+  padding: 12px 14px !important;
+  border: 1px solid rgba(0,0,0,.12) !important;
+  border-radius: 14px !important;
+  background: rgba(255,255,255,.98) !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,.18) !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif !important;
+}
+.ruc-pam-floating-title {
+  font-weight: 700 !important;
+  margin: 0 22px 8px 0 !important;
+  color: #111827 !important;
+  font-size: 14px !important;
+}
+.ruc-pam-floating-close {
+  position: absolute !important;
+  top: 6px !important;
+  right: 8px !important;
+  border: 0 !important;
+  background: transparent !important;
+  cursor: pointer !important;
+  font-size: 18px !important;
+  line-height: 1 !important;
+  color: #6b7280 !important;
+}

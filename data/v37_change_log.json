@@ -1,0 +1,237 @@
+[
+  {
+    "type": "clean_name",
+    "old": "中国人民大学学 报",
+    "new": "中国人民大学学报"
+  },
+  {
+    "type": "pamLevel",
+    "name": "人民日报",
+    "old": "A",
+    "new": ""
+  },
+  {
+    "type": "pamLevel",
+    "name": "光明日报",
+    "old": "A",
+    "new": ""
+  },
+  {
+    "type": "clean_name",
+    "old": "北京大学学报(哲 学社会科学版)",
+    "new": "北京大学学报(哲学社会科学版)"
+  },
+  {
+    "type": "clean_name",
+    "old": "JOURNAL OF INDIAN AND BUDDHIST STUDIES （日语）",
+    "new": "JOURNALOFINDIANANDBUDDHISTSTUDIES(日语)"
+  },
+  {
+    "type": "clean_name",
+    "old": "THE JOURNAL OF EAST ASIAN BUDDHIST STUDIES（日语）",
+    "new": "THEJOURNALOFEASTASIANBUDDHISTSTUDIES(日语)"
+  },
+  {
+    "type": "clean_name",
+    "old": "中共中央党校（国家行政学院）学报",
+    "new": "中共中央党校(国家行政学院)学报"
+  },
+  {
+    "type": "clean_name",
+    "old": "中国临床心理学 杂志",
+    "new": "中国临床心理学杂志"
+  },
+  {
+    "type": "clean_name",
+    "old": "中国人口·资源与 环境",
+    "new": "中国人口·资源与环境"
+  },
+  {
+    "type": "clean_name",
+    "old": "中国卫生政策研 究",
+    "new": "中国卫生政策研究"
+  },
+  {
+    "type": "clean_name",
+    "old": "中国特色社会主 义研究",
+    "new": "中国特色社会主义研究"
+  },
+  {
+    "type": "clean_name",
+    "old": "中国高校社会科 学",
+    "new": "中国高校社会科学"
+  },
+  {
+    "type": "clean_name",
+    "old": "中央研究院历史 语言研究所集刊",
+    "new": "中央研究院历史语言研究所集刊"
+  },
+  {
+    "type": "clean_name",
+    "old": "中央研究院近代 史研究所集刊",
+    "new": "中央研究院近代史研究所集刊"
+  },
+  {
+    "type": "clean_name",
+    "old": "中山大学学报(社 会科学版)",
+    "new": "中山大学学报(社会科学版)"
+  },
+  {
+    "type": "clean_name",
+    "old": "北京大学教育评 论",
+    "new": "北京大学教育评论"
+  },
+  {
+    "type": "clean_name",
+    "old": "北京行政学院学 报",
+    "new": "北京行政学院学报"
+  },
+  {
+    "type": "clean_name",
+    "old": "华中师范大学学 报(人文社会科学 版)",
+    "new": "华中师范大学学报(人文社会科学版)"
+  },
+  {
+    "type": "clean_name",
+    "old": "南京大学学报(哲 学.人文科学.社 会科学版)",
+    "new": "南京大学学报(哲学.人文科学.社会科学版)"
+  },
+  {
+    "type": "clean_name",
+    "old": "吉林大学社会科 学学报",
+    "new": "吉林大学社会科学学报"
+  },
+  {
+    "type": "clean_name",
+    "old": "复旦学报(社会科 学版)",
+    "new": "复旦学报(社会科学版)"
+  },
+  {
+    "type": "clean_name",
+    "old": "外交评论(外交学 院学报)",
+    "new": "外交评论(外交学院学报)"
+  },
+  {
+    "type": "clean_name",
+    "old": "当代世界与社会 主义",
+    "new": "当代世界与社会主义"
+  },
+  {
+    "type": "clean_name",
+    "old": "思想理论教育导 刊",
+    "new": "思想理论教育导刊"
+  },
+  {
+    "type": "clean_name",
+    "old": "数量经济技术经 济研究",
+    "new": "数量经济技术经济研究"
+  },
+  {
+    "type": "clean_name",
+    "old": "武汉大学学报（人 文科学版）",
+    "new": "武汉大学学报（人文科学版）"
+  },
+  {
+    "type": "clean_name",
+    "old": "江苏行政学院学 报",
+    "new": "江苏行政学院学报"
+  },
+  {
+    "type": "clean_name",
+    "old": "浙江大学学报(人 文社会科学版)",
+    "new": "浙江大学学报(人文社会科学版)"
+  },
+  {
+    "type": "clean_name",
+    "old": "清华大学学报(哲 学社会科学版)",
+    "new": "清华大学学报(哲学社会科学版)"
+  },
+  {
+    "type": "clean_name",
+    "old": "清华大学教育研 究",
+    "new": "清华大学教育研究"
+  },
+  {
+    "type": "clean_name",
+    "old": "科学学与科学技 术管理",
+    "new": "科学学与科学技术管理"
+  },
+  {
+    "type": "clean_name",
+    "old": "经济学（季刊）",
+    "new": "经济学(季刊)"
+  },
+  {
+    "type": "clean_name",
+    "old": "经济理论与经济 管理",
+    "new": "经济理论与经济管理"
+  },
+  {
+    "type": "clean_name",
+    "old": "马克思主义与现 实",
+    "new": "马克思主义与现实"
+  },
+  {
+    "type": "clean_name",
+    "old": "上海体育学院学 报",
+    "new": "上海体育学院学报"
+  },
+  {
+    "type": "clean_name",
+    "old": "中共中央党校学 报",
+    "new": "中共中央党校学报"
+  },
+  {
+    "type": "clean_name",
+    "old": "中国现代文学研 究丛刊",
+    "new": "中国现代文学研究丛刊"
+  },
+  {
+    "type": "clean_name",
+    "old": "中央音乐学院学 报",
+    "new": "中央音乐学院学报"
+  },
+  {
+    "type": "clean_name",
+    "old": "北京体育大学学 报",
+    "new": "北京体育大学学报"
+  },
+  {
+    "type": "clean_name",
+    "old": "国家行政学院学 报",
+    "new": "国家行政学院学报"
+  },
+  {
+    "type": "clean_name",
+    "old": "新华文摘（全文转 载）",
+    "new": "新华文摘(全文转载)"
+  },
+  {
+    "type": "clean_name",
+    "old": "现代传播(中国传 媒大学学报)",
+    "new": "现代传播(中国传媒大学学报)"
+  },
+  {
+    "type": "pamLevel",
+    "name": "美术",
+    "old": "",
+    "new": "C"
+  },
+  {
+    "type": "pamLevel",
+    "name": "语言教学与研究",
+    "old": "",
+    "new": "C"
+  },
+  {
+    "type": "pamLevel",
+    "name": "语言科学",
+    "old": "",
+    "new": "C"
+  },
+  {
+    "type": "add_missing",
+    "name": "马克思主义理论学科研究",
+    "new": "pamLevel B / school2022Level 学校中文B"
+  }
+]

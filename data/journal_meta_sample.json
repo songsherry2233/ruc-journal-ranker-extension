@@ -1,0 +1,44 @@
+[
+  {
+    "name": "中国社会科学",
+    "rucLevel": "A+",
+    "cas": "社科期刊，非中科院SCI分区",
+    "impactFactor": "",
+    "cssci": "CSSCI"
+  },
+  {
+    "name": "管理世界",
+    "rucLevel": "A+",
+    "cas": "社科期刊，非中科院SCI分区",
+    "impactFactor": "",
+    "cssci": "CSSCI"
+  },
+  {
+    "name": "公共管理学报",
+    "rucLevel": "A",
+    "cas": "社科期刊，非中科院SCI分区",
+    "impactFactor": "",
+    "cssci": "CSSCI"
+  },
+  {
+    "name": "中国行政管理",
+    "rucLevel": "A",
+    "cas": "社科期刊，非中科院SCI分区",
+    "impactFactor": "",
+    "cssci": "CSSCI"
+  },
+  {
+    "name": "中国土地科学",
+    "rucLevel": "A",
+    "cas": "社科期刊，非中科院SCI分区",
+    "impactFactor": "",
+    "cssci": "CSSCI"
+  },
+  {
+    "name": "Journal of Public Administration Research and Theory",
+    "rucLevel": "",
+    "cas": "",
+    "impactFactor": "请自行填入JCR年份IF",
+    "cssci": ""
+  }
+]
